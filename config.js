@@ -7,6 +7,7 @@ const CONFIG = {
   nickname: 'Eliza', // shown on the box lid and the final screen
   themeColor: '#5b4e7c',
   puzzleImage: 'assets/face.png',
+  puzzleLookalikes: [], // tiles that look identical, counted from 0 (left to right, top to bottom)
 
   riddle: {
     prompt: 'knock knock knock knock knock',
