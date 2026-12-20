@@ -8,7 +8,7 @@ const CONFIG = {
   themeColor: '#5b4e7c',
   puzzleImage: 'assets/face.png',
   puzzleLookalikes: [], // tiles that look identical, counted from 0 (left to right, top to bottom)
-  puzzleGap: 8, // the tile left out while playing, counted the same way
+  puzzleGap: 2, // the tile left out while playing, counted the same way
 
   riddle: {
     prompt: 'knock knock knock knock knock',
