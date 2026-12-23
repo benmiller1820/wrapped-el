@@ -97,6 +97,9 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 
 #screen .btn { transition: transform .1s, box-shadow .1s, opacity .6s; }
 #screen .late { visibility: hidden; opacity: 0; }
+#screen a.btn { display: inline-block; text-decoration: none; }
+#screen .go { display: flex; flex-direction: column; align-items: center; gap: 24px; }
+#screen .small { font-size: 1rem; }
 
 /* ---------- Instruction label ---------- */
 #say {
@@ -268,6 +271,7 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 .tag input::placeholder { color: #6d6670; font-weight: 600; }
 .tag .note { min-height: 1.45em; font-weight: 800; color: color-mix(in srgb, var(--theme) 85%, #000); }
 .tag .big-answer { font-size: 2.6rem; font-weight: 900; color: var(--theme); }
+.tag .answer { margin-top: 6px; font-size: 1.5rem; line-height: 1.25; font-weight: 900; color: var(--theme); text-wrap: balance; }
 .tag .btn { align-self: center; }
 .tag.wrong { animation: wrong .4s; }
 @keyframes wrong { 20%, 60% { transform: translateX(-9px); } 40%, 80% { transform: translateX(9px); } }

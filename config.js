@@ -13,17 +13,19 @@ const CONFIG = {
   riddle: {
     prompt: 'knock knock knock knock knock',
     answers: ['1bv2rqkgtgp'],
+    shown: ['S25vY2sga25vY2s='], // base64, shown once they get it right
   },
 
   pigLatin: {
     phrase: 'Enbayway Iswayway Ilarioushayway',
     answers: ['1wqbcn38cty'],
+    shown: ['QmVuIGlzIGhpbGFyaW91cw=='], // base64, shown once they get it right
   },
 
   unknowable: {
     question: 'What is your biggest fear?',
     answers: ['1k69lp6emox'],
-    reveal: 'c3RhaXJz', // base64, shown after three wrong guesses
+    reveal: 'c3RhaXJz', // base64, shown after three wrong guesses or the right answer
   },
 
   finalUrl: 'aHR0cHM6Ly9lbGl6YWJldGhobWlsbGVyLmNvbQ==', // base64
